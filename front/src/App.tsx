@@ -6,6 +6,7 @@ import Registration from "./pages/registration";
 import CreateFundraiser from "./pages/create_fundraiser";
 import Fundraisers from "./pages/fundraiser";
 import LogisticsOffer from "./pages/logisticsOffer";
+import CreateLogisticOffer from "./pages/create_logistics_offer";
 
 
 export default function App() {
@@ -20,6 +21,7 @@ export default function App() {
         <Route path="/create_fundraiser" element={<CreateFundraiser />} />
         <Route path="/fundraisers" element={<Fundraisers />} />
         <Route path="/logistics_offer" element={<LogisticsOffer />} />
+        <Route path="/logistics_offer/create" element={<CreateLogisticOffer />} />
       </Routes>
     </>
   );

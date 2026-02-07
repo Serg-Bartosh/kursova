@@ -1,17 +1,48 @@
-/* === BASE === */
+/* === TOGGLE BUTTON === */
+.header-toggle {
+    position: fixed;
+    bottom: 8px;
+    left: 8px;
+    z-index: 300;
+}
+
+.header-toggle button {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* === HEADER === */
 .header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 16px 40px;
+    padding: 16px 60px 16px 40px;
+    /* сдвиг кнопок левее */
     background: white;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
     position: sticky;
     top: 0;
     z-index: 100;
     width: 100%;
+    transition: transform 0.3s ease;
 }
 
+.header-hidden {
+    transform: translateY(-100%);
+}
+
+/* === ELEMENTS === */
 .logo {
     font-size: 22px;
     font-weight: 700;
@@ -23,6 +54,10 @@
     text-decoration: none;
     color: #1f2937;
     font-weight: 500;
+}
+
+.auth {
+    margin-right: 54px;
 }
 
 .auth button {
@@ -46,33 +81,20 @@
 /* === RESPONSIVE === */
 @media (max-width: 900px) {
     .header {
-        padding: 12px 20px;
-    }
-
-    .nav a {
-        margin: 0 10px;
-        font-size: 14px;
-    }
-
-    .auth button {
-        padding: 8px 12px;
-        font-size: 14px;
+        padding: 12px 40px 12px 20px;
     }
 }
 
 @media (max-width: 650px) {
     .header {
         flex-wrap: wrap;
-        gap: 10px;
+        gap: 6px;
         justify-content: center;
-        text-align: center;
-        padding: 12px 10px;
     }
 
     .logo {
         width: 100%;
         text-align: center;
-        font-size: 20px;
     }
 
     .nav {
@@ -84,10 +106,7 @@
         width: 100%;
         display: flex;
         justify-content: center;
-    }
-
-    .nav a {
-        margin: 0 8px;
+        margin-right: 0;
     }
 }
 

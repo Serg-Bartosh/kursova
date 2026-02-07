@@ -17,8 +17,7 @@ export default function LogisticOffers() {
                 setOffers(Array.isArray(data) ? data : data.data || []);
                 setLoading(false);
             })
-            .catch(err => {
-                console.error(err);
+            .catch(() => {
                 setError("Ошибка загрузки офферов");
                 setLoading(false);
             });
@@ -32,7 +31,7 @@ export default function LogisticOffers() {
         <main className="offers-container">
             <div className="offers-header">
                 <h1 className="offers-title">Логистические предложения</h1>
-                <Link to="/logistic/create">
+                <Link to="/logistics_offer/create">
                     <button className="create-offer-btn">Создать объявление</button>
                 </Link>
             </div>
@@ -40,24 +39,35 @@ export default function LogisticOffers() {
             <div className="offers-list">
                 {offers.map(offer => (
                     <div className="offer-card" key={offer._id}>
-                        <h2 className="offer-title">{offer.title}</h2>
-                        <p className="offer-desc">{offer.description}</p>
+                        <div className="offer-main">
+                            <h2 className="offer-title">{offer.title}</h2>
+                            <p className="offer-desc">{offer.description}</p>
 
-                        <div className="offer-info">
-                            <span><strong>Автор:</strong> {offer.username}</span>
-                            <span><strong>Район:</strong> {offer.district}</span>
-                            <span>
-                                <strong>Цена:</strong>{" "}
-                                {offer.price && offer.price > 0 ? `${offer.price} ₴` : "Бесплатно"}
-                            </span>
-                            {offer.deadline && (
+                            <div className="offer-info">
+                                <span><strong>Район:</strong> {offer.district}</span>
                                 <span>
-                                    <strong>Срок:</strong> {new Date(offer.deadline).toLocaleDateString()}
+                                    <strong>Цена:</strong>{" "}
+                                    {offer.price > 0 ? `${offer.price} ₴` : "Бесплатно"}
                                 </span>
-                            )}
+                                {offer.deadline && (
+                                    <span>
+                                        <strong>Срок:</strong>{" "}
+                                        {new Date(offer.deadline).toLocaleDateString()}
+                                    </span>
+                                )}
+                            </div>
+
+                            <button className="respond-btn">Откликнуться</button>
                         </div>
 
-                        <button className="respond-btn">Откликнуться</button>
+                        <div className="offer-author">
+                            <div className="author-avatar">
+                                {offer.username?.charAt(0).toUpperCase()}
+                            </div>
+                            <div className="author-info">
+                                <span className="author-name">{offer.username}</span>
+                            </div>
+                        </div>
                     </div>
                 ))}
             </div>

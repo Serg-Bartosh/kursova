@@ -1,0 +1,188 @@
+html,
+body,
+#root {
+    min-height: 100%;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+}
+
+.fundraisers-page {
+    min-height: 100vh;
+    width: 100%;
+    padding: 60px 20px;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #2563eb, #60a5fa);
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.fundraisers-wrapper {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 32px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.loading {
+    text-align: center;
+    font-size: 22px;
+    padding: 100px;
+    color: white;
+}
+
+.error {
+    color: #ffb4b4;
+}
+
+.create-btn-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.create-btn {
+    background: #22c55e;
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.create-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(34, 197, 94, 0.4);
+}
+
+/* === СЕТКА КАРТОЧЕК === */
+.fundraisers-grid {
+    width: 100%;
+    display: grid;
+    gap: 24px;
+
+    /* Мобильный — 1 колонка */
+    grid-template-columns: repeat(1, 1fr);
+}
+
+/* Планшеты — 2 колонки */
+@media (min-width: 768px) {
+    .fundraisers-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ПК — 3 колонки */
+@media (min-width: 1200px) {
+    .fundraisers-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* === КАРТОЧКА === */
+.fund-card {
+    background: white;
+    padding: 24px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.fund-card h3 {
+    color: #1e3a8a;
+    font-size: 22px;
+}
+
+.description {
+    color: #374151;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.meta {
+    font-size: 14px;
+    color: #1f2937;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #22c55e;
+    transition: width 0.4s ease;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag {
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.primary-btn {
+    margin-top: auto;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.primary-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4);
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 0.6s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

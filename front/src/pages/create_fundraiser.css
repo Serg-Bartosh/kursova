@@ -1,0 +1,96 @@
+html,
+body,
+#root {
+    height: 100%;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+.fundraiser-page {
+    min-height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fundraiser-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.fundraiser-card h2 {
+    font-size: 28px;
+    color: #14532d;
+    margin-bottom: 10px;
+}
+
+.fundraiser-card p {
+    color: #374151;
+    margin-bottom: 30px;
+}
+
+.fundraiser-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.fundraiser-form input,
+.fundraiser-form textarea {
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.fundraiser-form input:focus,
+.fundraiser-form textarea:focus {
+    border-color: #16a34a;
+}
+
+.primary-btn {
+    background: #16a34a;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.primary-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(22, 163, 74, 0.4);
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .fundraiser-card {
+        padding: 30px;
+    }
+
+    .fundraiser-card h2 {
+        font-size: 24px;
+    }
+}

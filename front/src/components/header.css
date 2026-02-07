@@ -1,0 +1,109 @@
+/* === BASE === */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #1f2937;
+    font-weight: 500;
+}
+
+.auth button {
+    margin-left: 10px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.login {
+    background: transparent;
+    color: #2563eb;
+}
+
+.register {
+    background: #2563eb;
+    color: white;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+    .header {
+        padding: 12px 20px;
+    }
+
+    .nav a {
+        margin: 0 10px;
+        font-size: 14px;
+    }
+
+    .auth button {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 650px) {
+    .header {
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+        text-align: center;
+        padding: 12px 10px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+        font-size: 20px;
+    }
+
+    .nav {
+        width: 100%;
+        text-align: center;
+    }
+
+    .auth {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .nav a {
+        margin: 0 8px;
+    }
+}
+
+@media (max-width: 400px) {
+    .nav a {
+        display: block;
+        margin: 6px 0;
+    }
+
+    .auth {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .auth button {
+        width: 100%;
+        margin: 0;
+    }
+}

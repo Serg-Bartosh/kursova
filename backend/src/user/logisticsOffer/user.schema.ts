@@ -7,25 +7,24 @@ export type UserDocument = User & Document;
 export class User {
 
   @Prop({ required: true })
-  username: string;
+  declare username: string;
 
   @Prop({ required: true })
-  email: string;
+  declare email: string;
 
   @Prop({ required: true })
-  password: string;
+  declare password: string;
 
   @Prop({ required: false })
-  description: string;
+  declare description: string;
 
   @Prop({ required: false })
-  age: number;
+  declare age: number;
 
   @Prop({ required: false })
-  district: string;
-
+  declare district: string;
   @Prop({ default: true })
-  role: string;
+  declare role: string;
 
 
   // TODO: подумать про подвязку карты если над

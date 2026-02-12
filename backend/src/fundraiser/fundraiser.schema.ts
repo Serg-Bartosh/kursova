@@ -7,28 +7,28 @@ export type FundraiserDocument = Fundraiser & Document;
 export class Fundraiser {
 
   @Prop({ required: true })
-  title: string;
+  declare title: string;
 
   @Prop({ required: true })
-  description: string;
+  declare description: string;
 
   @Prop({ required: true })
-  goalAmount: number;
+  declare goalAmount: number;
 
   @Prop({ default: 0 })
-  collectedAmount: number;
+  declare collectedAmount: number;
 
   @Prop({ required: true })
-  creatorId: Types.ObjectId;
+  declare creatorId: Types.ObjectId;
 
   @Prop({ default: true })
-  isActive: boolean;
+  declare isActive: boolean;
 
   @Prop({ type: [String], default: [] })
-  tags: string[];
+  declare tags: string[];
 
   @Prop()
-  deadline: Date;
+  declare deadline: Date;
 }
 
 export const FundraiserSchema = SchemaFactory.createForClass(Fundraiser);

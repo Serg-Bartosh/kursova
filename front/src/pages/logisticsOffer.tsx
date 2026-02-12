@@ -8,7 +8,7 @@ export default function LogisticOffers() {
     const [error, setError] = useState(null);
 
     useEffect(() => {
-        fetch("http://localhost:3001/logistic/show/all")
+        fetch("http://localhost:1488/logistic/show/all")
             .then(res => {
                 if (!res.ok) throw new Error("Ошибка ответа сервера");
                 return res.json();

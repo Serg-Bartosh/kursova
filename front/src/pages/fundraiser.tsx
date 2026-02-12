@@ -7,7 +7,7 @@ export default function Fundraisers() {
     const [error, setError] = useState(null);
 
     useEffect(() => {
-        fetch("http://localhost:3001/fundraiser/show/all")
+        fetch("http://localhost:1488/fundraiser/show/all")
             .then(res => {
                 if (!res.ok) {
                     throw new Error("Ошибка ответа сервера");

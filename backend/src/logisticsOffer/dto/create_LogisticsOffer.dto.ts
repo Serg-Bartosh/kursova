@@ -10,27 +10,27 @@ import {
 export class CreateLogisticOfferDto {
     @IsString()
     @IsNotEmpty()
-    title: string;
+    declare title: string;
 
     @IsString()
     @IsNotEmpty()
-    description: string;
+    declare description: string;
 
     @IsMongoId()
-    creatorId: string;
+    declare creatorId: string;
 
     @IsString()
     @IsNotEmpty()
-    car: string;
+    declare car: string;
 
     @IsNumber()
     @Min(0)
-    price: number;
+    declare price: number;
 
     @IsString()
     @IsNotEmpty()
-    district: string;
+    declare district: string;
 
     @IsDateString()
-    deadline: Date;
+    declare deadline: Date;
 }

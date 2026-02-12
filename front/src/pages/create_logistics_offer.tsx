@@ -31,7 +31,7 @@ export default function CreateLogisticOffer() {
         setError("");
 
         try {
-            const res = await fetch("http://localhost:3001/logistic/create", {
+            const res = await fetch("http://localhost:1488/logistic/create", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"

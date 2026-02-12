@@ -11,27 +11,27 @@ import {
 export class CreateUserDto {
     @IsString()
     @MinLength(3)
-    username: string;
+    declare username: string;
 
     @IsEmail()
-    email: string;
+    declare email: string;
 
     @IsString()
     @MinLength(6)
-    password: string;
+    declare password: string;
 
     @IsOptional()
     @IsString()
-    description?: string;
+    declare description?: string;
 
     @IsOptional()
     @IsNumber()
     @Min(0)
-    age?: number;
+    declare age?: number;
 
     @IsString()
-    district: string;
+    declare district: string;
 
     @IsIn(['admin', 'volunteer', 'beneficiary'])
-    role: 'admin' | 'volunteer' | 'beneficiary';
+    declare role: 'admin' | 'volunteer' | 'beneficiary';
 }

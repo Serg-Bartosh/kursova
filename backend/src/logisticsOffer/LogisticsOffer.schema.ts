@@ -7,25 +7,24 @@ export type LogisticOfferDocument = LogisticOffer & Document;
 export class LogisticOffer {
 
   @Prop({ required: true })
-  title: string;
+  declare title: string;
 
   @Prop({ required: true })
-  description: string;
+  declare description: string;
 
   @Prop({ required: true })
-  price: number;
+  declare price: number;
 
   @Prop({ required: true })
-  creatorId: Types.ObjectId;
+  declare creatorId: Types.ObjectId;
 
   @Prop({ required: true })
-  district: string;
+  declare district: string;
 
   @Prop({ default: true })
-  isActive: boolean;
-
+  declare isActive: boolean;
   @Prop()
-  deadline: Date;
+  declare deadline: Date;
 }
 
 export const LogisticOfferSchema = SchemaFactory.createForClass(LogisticOffer);

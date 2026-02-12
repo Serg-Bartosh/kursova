@@ -4,18 +4,18 @@ export class CreateActivityFeedDto {
     @IsString()
     @IsNotEmpty({ message: 'Title is required' })
     @MinLength(3, { message: 'Title must be at least 3 characters' })
-    title: string;
+    declare title: string;
 
     @IsString()
     @IsMongoId({ message: 'creatorId must be a valid Mongo ID' })
-    creatorId: string;
+    declare creatorId: string;
 
     @IsString()
     @IsNotEmpty({ message: 'Description is required' })
     @MinLength(10, { message: 'Description must be at least 10 characters' })
-    description: string;
+    declare description: string;
 
     @IsOptional()
     @IsUrl({}, { message: 'photoUrl must be a valid URL' })
-    photoUrl?: string;
+    declare photoUrl?: string;
 }

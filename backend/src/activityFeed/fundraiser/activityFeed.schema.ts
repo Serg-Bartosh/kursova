@@ -7,16 +7,16 @@ export type ActivityFeedDocument = ActivityFeed & Document;
 export class ActivityFeed {
 
   @Prop({ required: true })
-  title: string;
+  declare title: string;
 
   @Prop({ required: true })
-  description: string;
+  declare description: string;
 
   @Prop({ required: true })
-  creatorId: Types.ObjectId;
+  declare creatorId: Types.ObjectId;
 
   @Prop({ required: false })
-  photoUrl?: string;
+  declare photoUrl?: string;
 }
 
 export const ActivityFeedSchema = SchemaFactory.createForClass(ActivityFeed);
